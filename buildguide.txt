@@ -1,3 +1,5 @@
-sudo mkdir /tmp/repo
-sudo make -j $(nproc) kernel-toolchain
-sudo make buildkernel stage-packages-kernel create-packages-kernel REPODIR=/tmp/repo INSTKERNNAME=linsysfix KMODDIR=/boot/linsysfix KERNCONF=linsysfix ABI=FreeBSD:15:amd64
+Run these commands as super user or root:
+
+mkdir /tmp/repo
+make -j $(nproc) kernel-toolchain
+make buildkernel stage-packages-kernel create-packages-kernel CPUTYPE=x86-64-v3 REPODIR=/tmp/repo INSTKERNNAME=gamekrnl KMODDIR=/boot/gamekrnl KERNCONF=gamekrnl ABI=FreeBSD:15:amd64
